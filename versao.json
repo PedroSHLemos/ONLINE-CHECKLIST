@@ -1,9 +1,9 @@
 {
-  "versao": "2.12.1",
-  "arquivo": "Checklist-BOX-2.12.1-atualizacao.zip",
-  "sha256": "ce17bef4c35226f14dbfa9d93e374ad396b4f0ded916bd411892fd41b06db862",
+  "versao": "2.13.0",
+  "arquivo": "Checklist-BOX-2.13.0-atualizacao.zip",
+  "sha256": "867610d8972fdae209e01bc871ddc299e97562113ef493affb9701cc67248844",
   "tipo": "app",
   "electron": "38.8.6",
-  "data": "2026-11-26T17:34:33.105Z",
-  "notas": "A sincronização automática a cada 20 s foi retirada: o PC recebe as novidades ao abrir e no botão Atualizar agora. O que você salva continua sendo enviado na hora."
+  "data": "2026-12-03T16:17:49.532Z",
+  "notas": "Origem do primitivo e valor do AS1 agora são opcionais. Usuários podem ter foto (Administração → Usuários e setores → Editar)."
 }
