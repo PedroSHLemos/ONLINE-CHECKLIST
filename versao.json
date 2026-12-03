@@ -1,9 +1,9 @@
 {
-  "versao": "2.13.0",
-  "arquivo": "Checklist-BOX-2.13.0-atualizacao.zip",
-  "sha256": "867610d8972fdae209e01bc871ddc299e97562113ef493affb9701cc67248844",
+  "versao": "2.13.1",
+  "arquivo": "Checklist-BOX-2.13.1-atualizacao.zip",
+  "sha256": "799f012a47d2f066d10b216cfb820f4f4bcf0c0d0e4e120b99ac02067e83c66e",
   "tipo": "app",
   "electron": "38.8.6",
-  "data": "2026-12-03T16:17:49.532Z",
-  "notas": "Origem do primitivo e valor do AS1 agora são opcionais. Usuários podem ter foto (Administração → Usuários e setores → Editar)."
+  "data": "2026-12-03T21:11:40.273Z",
+  "notas": "Novo acesso padrão do administrador."
 }
