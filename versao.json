@@ -1,9 +1,9 @@
 {
-  "versao": "2.14.1",
-  "arquivo": "Checklist-BOX-2.14.1-atualizacao.zip",
-  "sha256": "f68039127e1d2e0eedb52c2f0ce6e3f5cdc1bbfded6e6092339f976e8223edc8",
+  "versao": "2.14.2",
+  "arquivo": "Checklist-BOX-2.14.2-atualizacao.zip",
+  "sha256": "c97aa7989118b48b59f473002a56bbfdb999e67151e26c8e2e688fbeb4a6f1b4",
   "tipo": "app",
   "electron": "38.8.6",
   "data": "2026-12-10T22:59:07.238Z",
-  "notas": "Lista completa de veículos da linha (208 modelos agrupados, 100 novos com fotos), 110 funcionários do BOX com login por RE e atualização pela pasta da rede da fábrica."
+  "notas": "Lista completa de veículos da linha (208 modelos agrupados, 100 novos com fotos), 110 funcionários do BOX com login por RE e atualização pela pasta da rede da fábrica. A conexão escolhida vale para todos os usuários do Windows do PC."
 }
