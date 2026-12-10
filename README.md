@@ -2,4 +2,4 @@
 
 Ramo usado pela atualização automática do aplicativo. Não apague nem altere.
 
-Versão atual: **2.13.1** (2026-12-03)
+Versão atual: **2.14.1** (2026-12-10)

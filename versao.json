@@ -1,9 +1,9 @@
 {
-  "versao": "2.13.1",
-  "arquivo": "Checklist-BOX-2.13.1-atualizacao.zip",
-  "sha256": "799f012a47d2f066d10b216cfb820f4f4bcf0c0d0e4e120b99ac02067e83c66e",
+  "versao": "2.14.1",
+  "arquivo": "Checklist-BOX-2.14.1-atualizacao.zip",
+  "sha256": "f68039127e1d2e0eedb52c2f0ce6e3f5cdc1bbfded6e6092339f976e8223edc8",
   "tipo": "app",
   "electron": "38.8.6",
-  "data": "2026-12-03T21:11:40.273Z",
-  "notas": "Novo acesso padrão do administrador."
+  "data": "2026-12-10T22:59:07.238Z",
+  "notas": "Lista completa de veículos da linha (208 modelos agrupados, 100 novos com fotos), 110 funcionários do BOX com login por RE e atualização pela pasta da rede da fábrica."
 }
