@@ -1,9 +1,9 @@
 {
-  "versao": "2.14.3",
-  "arquivo": "Checklist-BOX-2.14.3-atualizacao.zip",
-  "sha256": "de70d32564917dfe4b29430c4926c9110c1421b4bd1f685d0cba245f47bfb2b5",
+  "versao": "2.15.0",
+  "arquivo": "Checklist-BOX-2.15.0-atualizacao.zip",
+  "sha256": "e500321a4feff75c15182463f9ee74f59ccd7c5201a2449ae7a4ff54207302c9",
   "tipo": "app",
   "electron": "38.8.6",
   "data": "2026-12-10T22:59:07.238Z",
-  "notas": "Todo o Pré-processo entra direto em Nova ficha. Inclui: veículos da linha com fotos e funcionários do BOX com login por RE."
+  "notas": "Visual renovado, usuários por setor com pesquisa, pasta dos relatórios escolhida pelo administrador e Excel reformulado."
 }
