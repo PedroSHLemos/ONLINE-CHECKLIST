@@ -1,9 +1,9 @@
 {
-  "versao": "2.15.1",
-  "arquivo": "Checklist-BOX-2.15.1-atualizacao.zip",
-  "sha256": "1aaea88a9c6905380561ec5033c8def6a6c9da94f4745db0d581e411293e5776",
+  "versao": "2.15.2",
+  "arquivo": "Checklist-BOX-2.15.2-atualizacao.zip",
+  "sha256": "ed90af4a2c778e54d9d832fae821e44cc1475e5607a9f6e24013e08520971586",
   "tipo": "app",
   "electron": "38.8.6",
   "data": "2026-12-10T22:59:07.238Z",
-  "notas": "Excel sem espaços vazios entre os blocos. Inclui a 2.15: visual renovado, usuários por setor, pasta dos relatórios e Excel reformulado."
+  "notas": "Cores do aplicativo voltam ao grafite. Inclui a 2.15: usuários por setor, pasta dos relatórios e Excel reformulado."
 }
